@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TiqaPro Digital Agency | المعقول ديجيتال — Création de Sites Web & SEO Maroc</title>
+  <meta name="description" content="Agence digitale TiqaPro (المعقول ديجيتال) au Maroc : création de sites web professionnels, référencement local Google (SEO), et solutions hôtelières 5 langues." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B192C;
+      --navy-light: #132844;
+      --gold: #D4AF37;
+      --gold-soft: #F3E5AB;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --linkedin: #0A66C2;
+      --whatsapp: #16A34A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .ar { font-family: 'Cairo', sans-serif; }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #fff;
+    }
+    .brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--navy-light);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: var(--gold);
+      font-size: 0.95rem;
+    }
+    .brand-text strong { display: block; font-size: 1.1rem; letter-spacing: 0.3px; }
+    .brand-text span { font-size: 0.78rem; color: var(--gold); }
+    nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #162E4D 100%);
+      color: #fff;
+      padding: 4.5rem 5% 4rem;
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: var(--gold-soft);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.85rem);
+      font-weight: 800;
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      line-height: 1.25;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: #CBD5E1;
+      font-size: 1.05rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.35); color: #fff; }
+    section { padding: 4rem 5%; max-width: 1180px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 2.5rem; }
+    .section-title h2 { font-size: 1.85rem; color: var(--navy); margin-bottom: 0.4rem; }
+    .section-title p { color: var(--muted); }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .card.featured {
+      border: 2px solid var(--gold);
+      position: relative;
+    }
+    .badge-top {
+      position: absolute;
+      top: -12px;
+      right: 16px;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+    }
+    .price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0.75rem 0;
+    }
+    .price span { font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+    .card ul { list-style: none; margin: 1rem 0 1.5rem; }
+    .card ul li {
+      padding: 0.35rem 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-bottom: 1px dashed var(--border);
+    }
+    .card ul li:last-child { border-bottom: none; }
+    .btn-card {
+      display: block;
+      text-align: center;
+      background: var(--navy);
+      color: #fff;
+      padding: 0.75rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .card.featured .btn-card { background: var(--gold); color: var(--navy); }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .work-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+    .work-item h3 { font-size: 1.08rem; color: var(--navy); margin-bottom: 0.35rem; }
+    .work-item p { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.9rem; }
+    .work-item a {
+      color: var(--linkedin);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+    .contact-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 20px;
+      padding: 2.75rem 2rem;
+      text-align: center;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .contact-box h2 { font-size: 1.8rem; margin-bottom: 0.65rem; }
+    .contact-box p { color: #CBD5E1; max-width: 620px; margin: 0 auto 1.75rem; }
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      justify-content: center;
+    }
+    .btn-wa { background: var(--whatsapp); color: #fff; }
+    .btn-mail { background: var(--gold); color: var(--navy); }
+    .btn-li { background: var(--linkedin); color: #fff; }
+    footer {
+      background: #07101D;
+      color: #94A3B8;
+      padding: 2.5rem 5%;
+      margin-top: 3rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.15rem;
+    }
+    .footer-links a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .li-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+    @media (max-width: 640px) {
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="https://tiqapro.com" class="brand">
+      <div class="brand-badge">TP</div>
+      <div class="brand-text">
+        <strong>TiqaPro Digital</strong>
+        <span class="ar">المعقول ديجيتال</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#packs">Tarifs</a>
+      <a href="#portfolio">Réalisations</a>
+      <a href="https://info-maroc.tiqapro.com" target="_blank" rel="noopener">Portail Info-Maroc</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="pill">Auto-Entrepreneur Agréé au Maroc • Agadir • Marrakech • Tiznit • Taroudant</div>
+    <h1>Propulsez votre activité sur Google avec un site web professionnel et rapide</h1>
+    <p>TiqaPro Digital Agency (<span class="ar">المعقول ديجيتال</span>) conçoit des sites vitrines, catalogues et plateformes hôtelières multilingues clés en main pour commerçants, artisans, cliniques et hôtels au Maroc.</p>
+    <div class="hero-actions">
+      <a href="#packs" class="btn btn-gold">Découvrir nos Packs</a>
+      <a href="#portfolio" class="btn btn-outline">Voir nos Réalisations Live</a>
+    </div>
+  </div>
+
+  <section id="packs">
+    <div class="section-title">
+      <h2>Nos Solutions & Tarifs Transparents</h2>
+      <p>Des formules adaptées à chaque taille d'activité au Maroc, sans frais cachés</p>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <div>
+          <h3>Pack Annuaire</h3>
+          <div class="price">150 <span>DH</span></div>
+          <ul>
+            <li>Fiche officielle sur Info-Maroc</li>
+            <li>Bouton WhatsApp Direct</li>
+            <li>Localisation Google Maps</li>
+            <li>Indexation Google rapide</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pack%20Annuaire%20(150%20DH)" class="btn-card">Commander</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Pack Vitrine Essentiel</h3>
+          <div class="price">300 <span>DH</span></div>
+          <ul>
+            <li>Site web complet (*.tiqapro.com)</li>
+            <li>Design Mobile-First & SSL</li>
+            <li>Galerie photos & services</li>
+            <li>Référencement local SEO</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pack%20Vitrine%20(300%20DH)" class="btn-card">Commander</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Pack Catalogue Pro</h3>
+          <div class="price">500 <span>DH</span></div>
+          <ul>
+            <li>Catalogue produits structuré</li>
+            <li>Commande directe WhatsApp</li>
+            <li>Optimisation Google Search Console</li>
+            <li>Inscription incluse sur Info-Maroc</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pack%20Catalogue%20Pro%20(500%20DH)" class="btn-card">Commander</a>
+      </div>
+
+      <div class="card featured">
+        <span class="badge-top">Tourisme & Riads</span>
+        <div>
+          <h3>Pack Hôtellerie 5 Langues</h3>
+          <div class="price">1 200 <span>DH</span></div>
+          <ul>
+            <li>5 Langues (FR / EN / DE / ES / AR)</li>
+            <li>Moteur calcul séjour & économie -15%</li>
+            <li>Réservation directe 0% commission</li>
+            <li>SEO international & Google Maps</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro,%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Pack%20H%C3%B4tellerie%205%20Langues%20(1200%20DH)" class="btn-card">Demander ce Pack</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="section-title">
+      <h2>Nos Réalisations & Démonstrations Live</h2>
+      <p>Testez directement en ligne la rapidité et la qualité de nos sites déployés</p>
+    </div>
+    <div class="portfolio-grid">
+      <div class="work-item">
+        <h3>Riad Dar Souss — Tiznit (Démo Hôtelière)</h3>
+        <p>Plateforme hôtelière interactive en 5 langues avec calculateur de nuitées et d'économie vs Booking (-15%).</p>
+        <a href="https://riad-darsouss.tiqapro.com" target="_blank" rel="noopener">Visiter riad-darsouss.tiqapro.com →</a>
+      </div>
+      <div class="work-item">
+        <h3>Hamza Tapis Agadir</h3>
+        <p>Catalogue digital d'artisanat et tapis marocains avec prise de contact instantanée.</p>
+        <a href="https://hamzatapisagadir.tiqapro.com" target="_blank" rel="noopener">Visiter hamzatapisagadir.tiqapro.com →</a>
+      </div>
+      <div class="work-item">
+        <h3>DamoBat — Plâtre & Décoration</h3>
+        <p>Site vitrine professionnel pour entreprise de décoration et travaux de bâtiment.</p>
+        <a href="https://damobat.tiqapro.com" target="_blank" rel="noopener">Visiter damobat.tiqapro.com →</a>
+      </div>
+      <div class="work-item">
+        <h3>Le Boudoir du Linge</h3>
+        <p>Boutique vitrine élégante pour linge de maison et décoration intérieure.</p>
+        <a href="https://leboudoiredulinge.tiqapro.com" target="_blank" rel="noopener">Visiter leboudoiredulinge.tiqapro.com →</a>
+      </div>
+      <div class="work-item">
+        <h3>Portail Info-Maroc (<span class="ar">المعقول</span>)</h3>
+        <p>Annuaire national et guide des professionnels indexé sur Google Search.</p>
+        <a href="https://info-maroc.tiqapro.com" target="_blank" rel="noopener">Visiter info-maroc.tiqapro.com →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-box">
+      <h2>Prêt à lancer votre présence digitale ?</h2>
+      <p>Contactez directement le fondateur de TiqaPro Digital Agency par email officiel, WhatsApp ou via notre profil professionnel LinkedIn.</p>
+      <div class="contact-links">
+        <a href="mailto:contact@tiqapro.com" class="btn btn-mail">📩 contact@tiqapro.com</a>
+        <a href="https://wa.me/212600044893" target="_blank" rel="noopener" class="btn btn-wa">📱 WhatsApp : +212 600 044 893</a>
+        <a href="https://www.linkedin.com/in/youness-dardary-83a939459" target="_blank" rel="noopener" class="btn btn-li">
+          <svg class="li-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          LinkedIn • Fondateur
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="color:#fff;">TiqaPro Digital Agency</strong> • <span class="ar" style="color:#D4AF37;">المعقول ديجيتال</span><br />
+        <small>Solutions Web & Référencement Local au Maroc — Auto-Entrepreneur Agréé</small>
+      </div>
+      <div class="footer-links">
+        <a href="https://tiqapro.com">🌐 tiqapro.com</a>
+        <a href="mailto:contact@tiqapro.com">📩 contact@tiqapro.com</a>
+        <a href="https://www.linkedin.com/in/youness-dardary-83a939459" target="_blank" rel="noopener" aria-label="Profil LinkedIn Youness Dardary">
+          <svg class="li-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
