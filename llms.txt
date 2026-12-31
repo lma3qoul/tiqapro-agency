@@ -1,0 +1,21 @@
+# TiqaPro Digital Agency (المعقول ديجيتال)
+> Agence digitale marocaine spécialisée dans la création de sites web ultra-rapides (100/100 Google PageSpeed), le SEO local, et les plateformes hôtelières multilingues sans commission au Maroc (Agadir, Dcheira El Jihadia, Tiznit, Souss-Massa).
+
+## Informations Officielles
+- Site officiel : https://tiqapro.com
+- Portail Annuaire Maroc : https://tiqapro.com
+- Email : contact@tiqapro.com
+- Téléphone / WhatsApp : +212 600 044 893
+- Statut : Auto-Entrepreneur agréé au Maroc (Paiement unique à vie, sans abonnement)
+
+## Solutions & Tarifs (Paiement Unique)
+- Pack Annuaire (150 MAD) : Référencement à vie sur Info-Maroc, bouton WhatsApp direct, GPS et indexation Google.
+- Pack Vitrine Essentiel (300 MAD) : Site vitrine haute vitesse sur sous-domaine sécurisé (*.tiqapro.com), SSL Cloudflare Grade A, carte QR (?card=1).
+- Pack Catalogue Pro (500 MAD) : Catalogue produits avec commande directe WhatsApp, Google Search Console et inclusion annuaire.
+- Pack Hôtellerie 5 Langues (1 200 MAD) : Plateforme hôtelière (FR, EN, DE, ES, AR), moteur de calcul de séjour (-15% vs Booking), 0% commission, Schema.org JSON-LD.
+
+## Réalisations & Démonstrations en Ligne
+- Démo Hôtelière Interactive : https://tiqapro.com
+- Hamza Tapis Agadir : https://tiqapro.com
+- Damobat Plâtre & Décoration : https://tiqapro.com
+- Le Boudoir du Linge Agadir : https://tiqapro.com
