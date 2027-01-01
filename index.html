@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">TiqaPro Digital Agency (المعقول ديجيتال) | Création de Sites Web & Solutions Digitales au Maroc</title>
+  <meta name="description" content="TiqaPro Digital Agency (المعقول ديجيتال) — Agence digitale à Agadir et Inezgane. Création de sites web ultra-rapides, sécurisés (SSL Grade A) et optimisés Google. Paiement unique à vie sans abonnement." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tiqapro.com/" />
+  <meta property="og:title" content="TiqaPro Digital Agency (المعقول ديجيتال) — Paiement Unique à Vie" />
+  <meta property="og:description" content="Sites web professionnels, catalogues interactifs et plateformes hôtelières 5 langues. Zéro abonnement, propriété à vie." />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "TiqaPro Digital Agency (المعقول ديجيتال)",
+    "url": "https://tiqapro.com",
+    "email": "contact@tiqapro.com",
+    "telephone": "+212600044893",
+    "founder": {
+      "@type": "Person",
+      "name": "Youness Dardary",
+      "sameAs": "https://www.linkedin.com/in/youness-dardary-83a939459"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Inezgane / Agadir",
+      "addressRegion": "Souss-Massa",
+      "addressCountry": "MA"
+    },
+    "priceRange": "150 MAD - 1200 MAD"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --gold: #d97706;
+      --emerald: #059669;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; }
+
+    /* Navbar */
+    header { background: rgba(15, 23, 42, 0.96); backdrop-filter: blur(10px); color: #fff; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-container { max-width: 1180px; margin: auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .logo { font-size: 1.35rem; font-weight: 800; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .logo span { color: #38bdf8; }
+    .lang-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: rgba(255,255,255,0.1); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    /* Hero */
+    .hero { background: radial-gradient(circle at top right, #1e293b, #0f172a); color: #fff; padding: 70px 20px 80px; text-align: center; }
+    .pill { display: inline-block; background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); color: #7dd3fc; padding: 5px 15px; border-radius: 99px; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(1.85rem, 4vw, 2.8rem); max-width: 850px; margin: 0 auto 16px; line-height: 1.25; font-weight: 800; }
+    .hero p { color: #cbd5e1; max-width: 680px; margin: 0 auto 30px; font-size: 1.08rem; }
+    .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.95rem; transition: 0.2s; cursor: pointer; border: none; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-wa { background: #16a34a; color: #fff; }
+    .btn-wa:hover { background: #15803d; }
+    .btn-ghost { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.18); }
+
+    /* Trust Metrics */
+    .metrics { max-width: 1100px; margin: -35px auto 0; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; position: relative; z-index: 10; }
+    .metric-card { background: var(--surface); padding: 18px; border-radius: 14px; box-shadow: 0 10px 25px rgba(15,23,42,0.06); border: 1px solid var(--border); text-align: center; }
+    .metric-card strong { display: block; font-size: 1.35rem; color: var(--primary); margin-bottom: 2px; }
+    .metric-card span { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+
+    /* Sections */
+    .section { max-width: 1180px; margin: auto; padding: 65px 20px; }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 40px; }
+    .sec-head h2 { font-size: 1.9rem; color: var(--primary); margin-bottom: 8px; }
+    .sec-head p { color: var(--muted); font-size: 1rem; }
+    .sub-label { display: inline-block; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin-bottom: 6px; }
+
+    /* Portfolio & Demos Grid */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
+    .work-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; box-shadow: 0 4px 16px rgba(15,23,42,0.04); display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; }
+    .work-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15,23,42,0.08); }
+    .tag-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 8px; }
+    .tag-live { background: #ecfdf5; color: var(--emerald); font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+    .tag-demo { background: #eff6ff; color: var(--accent); font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+    .tag-cat { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .work-card h3 { font-size: 1.2rem; color: var(--primary); margin-bottom: 8px; }
+    .work-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 20px; flex: 1; }
+    .work-link { display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: 11px; background: #f1f5f9; color: var(--primary); font-weight: 700; border-radius: 10px; text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
+    .work-link:hover { background: var(--primary); color: #fff; }
+
+    /* Pricing */
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 20px; }
+    .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; position: relative; }
+    .price-card.featured { border: 2px solid var(--accent); box-shadow: 0 12px 30px rgba(2,132,199,0.12); }
+    .pop-badge { position: absolute; top: -12px; right: 20px; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 3px 12px; border-radius: 99px; }
+    .price-card h3 { font-size: 1.15rem; color: var(--primary); margin-bottom: 6px; }
+    .amount { font-size: 2rem; font-weight: 800; color: var(--primary); margin: 10px 0 4px; }
+    .amount span { font-size: 0.88rem; font-weight: 600; color: var(--muted); }
+    .features { list-style: none; margin: 18px 0 24px; flex: 1; }
+    .features li { font-size: 0.9rem; color: var(--text); padding: 6px 0; border-bottom: 1px dashed #e2e8f0; }
+
+    /* Footer */
+    footer { background: var(--primary); color: #94a3b8; padding: 45px 20px; text-align: center; font-size: 0.9rem; }
+    footer strong { color: #fff; font-size: 1.05rem; }
+    footer a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    .footer-links { margin: 14px 0; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="#" class="logo">TiqaPro <span>Digital Agency</span></a>
+    <div class="lang-group">
+      <button class="lang-btn active" onclick="setLang('fr', this)">Français</button>
+      <button class="lang-btn" onclick="setLang('ar', this)">العربية</button>
+      <button class="lang-btn" onclick="setLang('en', this)">English</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="pill" id="h-pill">🇲🇦 Agadir • Inezgane • Maroc — Auto-Entrepreneur Agréé</div>
+  <h1 id="h-title">Votre Site Web Professionnel, Sécurisé & Ultra-Rapide — Paiement Unique à Vie</h1>
+  <p id="h-sub">Zéro abonnement mensuel, zéro base de données vulnérable. Nous concevons des plateformes sur mesure (SSL Grade A, Google PageSpeed 95–100) avec réservation directe WhatsApp et carte QR imprimable.</p>
+  <div class="hero-btns">
+    <a href="#demos" class="btn btn-primary" id="h-btn1">🚀 Explorer nos Démos Live</a>
+    <a href="#tarifs" class="btn btn-ghost" id="h-btn2">💎 Voir les Packs (dès 150 DH)</a>
+    <a href="https://wa.me/212600044893" target="_blank" class="btn btn-wa" id="h-btn3">💬 Discuter sur WhatsApp</a>
+  </div>
+</section>
+
+<div class="metrics">
+  <div class="metric-card">
+    <strong>0 DH / mois</strong>
+    <span id="m-1">Propriété à vie sans abonnement</span>
+  </div>
+  <div class="metric-card">
+    <strong>Grade A (SSL)</strong>
+    <span id="m-2">Sécurité maximale Cloudflare Edge</span>
+  </div>
+  <div class="metric-card">
+    <strong>95–100 / 100</strong>
+    <span id="m-3">Vitesse Google PageSpeed & SEO</span>
+  </div>
+  <div class="metric-card">
+    <strong>5 Langues</strong>
+    <span id="m-4">Multilingue & Réservation WhatsApp</span>
+  </div>
+</div>
+
+<!-- Section 1: Réalisations Clients Confirmées -->
+<section class="section" id="realisations">
+  <div class="sec-head">
+    <span class="sub-label" id="s1-tag">PORTFOLIO OFFICIEL</span>
+    <h2 id="s1-title">Nos Réalisations Clients & Portail</h2>
+    <p id="s1-sub">Des entreprises réelles au Maroc qui nous font confiance pour leur présence digitale</p>
+  </div>
+
+  <div class="grid-3">
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-live">● Client Vérifié</span>
+        <span class="tag-cat">Artisanat & Tapis • Agadir</span>
+      </div>
+      <h3>Hamza Tapis Agadir</h3>
+      <p id="w-hamza">Vitrine digitale dédiée au tapis marocain authentique à Agadir avec présentation des collections et prise de contact directe WhatsApp.</p>
+      <a href="https://hamzatapisagadir.tiqapro.com" target="_blank" class="work-link">Visiter le site live ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-live">● Client Vérifié</span>
+        <span class="tag-cat">Plâtre & Décoration • Aït Melloul</span>
+      </div>
+      <h3>DamoBat — Plâtre & Décoration</h3>
+      <p id="w-damo">Site vitrine professionnel pour travaux de plâtre architectural, faux plafonds et décoration intérieure à Aït Melloul et Agadir.</p>
+      <a href="https://damobat.tiqapro.com" target="_blank" class="work-link">Visiter le site live ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-live">● Client Vérifié</span>
+        <span class="tag-cat">Linge de Maison • Agadir</span>
+      </div>
+      <h3>Le Boudoir du Linge</h3>
+      <p id="w-boudoir">Catalogue élégant de linge de maison haut de gamme à Agadir avec commande rapide et accompagnement client sur WhatsApp.</p>
+      <a href="https://leboudoiredulinge.tiqapro.com" target="_blank" class="work-link">Visiter le site live ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-live">● Écosystème TiqaPro</span>
+        <span class="tag-cat">Annuaire Officiel • Maroc</span>
+      </div>
+      <h3>Portail Info-Maroc (المعقول)</h3>
+      <p id="w-info">Annuaire professionnel indexé sur Google regroupant exclusivement les entreprises et professionnels vérifiés au Maroc.</p>
+      <a href="https://info-maroc.tiqapro.com" target="_blank" class="work-link">Explorer l'annuaire ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2: Démos Interactives Live -->
+<section class="section" id="demos" style="padding-top: 10px;">
+  <div class="sec-head">
+    <span class="sub-label" id="s2-tag">DÉMONSTRATIONS INTERACTIVES</span>
+    <h2 id="s2-title">Testez nos Modèles Sur Mesure en Direct</h2>
+    <p id="s2-sub">Chaque modèle ci-dessous est personnalisable instantanément avec votre nom, votre ville, vos photos et votre numéro WhatsApp</p>
+  </div>
+
+  <div class="grid-3">
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-demo">✨ Démo Live 5 Langues</span>
+        <span class="tag-cat">Hôtellerie & Résidences</span>
+      </div>
+      <h3>Résidence Agadir Bay (Démo)</h3>
+      <p id="d-hotel">Plateforme hôtelière en 5 langues (FR, AR, EN, ES, DE) avec calculateur d'économie directe (-15%), 0% commission et carte QR réception.</p>
+      <a href="https://residence-agadirbay.tiqapro.com" target="_blank" class="work-link">Tester la démo Hôtel ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-demo">✨ Démo Catalogue Pro</span>
+        <span class="tag-cat">Location de Voitures</span>
+      </div>
+      <h3>Souss Auto Rental (Démo)</h3>
+      <p id="d-auto">Catalogue de flotte automobile avec filtre par catégorie, simulateur de durée avec remises automatiques (-10% / -15%) et réservation WhatsApp.</p>
+      <a href="https://souss-auto-rental.tiqapro.com" target="_blank" class="work-link">Tester la démo Auto ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-demo">✨ Démo Architecturale</span>
+        <span class="tag-cat">Ameublement & Design</span>
+      </div>
+      <h3>Atelier Design Souss (Démo)</h3>
+      <p id="d-design">Vitrine éditoriale sur mesure pour showrooms d'ameublement et décoration intérieure avec estimateur de budget projet au m².</p>
+      <a href="https://atelier-design-souss.tiqapro.com" target="_blank" class="work-link">Tester la démo Design ↗</a>
+    </div>
+
+    <div class="work-card">
+      <div class="tag-row">
+        <span class="tag-demo">✨ Démo Riad & Maison d'Hôtes</span>
+        <span class="tag-cat">Tourisme & Riads</span>
+      </div>
+      <h3>Riad Dar Souss (Démo)</h3>
+      <p id="d-riad">Expérience immersive complète pour riads et maisons d'hôtes avec galerie, réservation directe sans intermédiaire et fiche contact VCF.</p>
+      <a href="https://riad-darsouss.tiqapro.com" target="_blank" class="work-link">Tester la démo Riad ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Tarifs -->
+<section class="section" id="tarifs">
+  <div class="sec-head">
+    <span class="sub-label" id="s3-tag">TARIFS TRANSPARENTS</span>
+    <h2 id="s3-title">Un Seul Paiement, Votre Site à Vie</h2>
+    <p id="s3-sub">Aucun abonnement mensuel, aucun frais caché. Vous êtes propriétaire de votre présence digitale</p>
+  </div>
+
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3>Pack Annuaire</h3>
+      <div class="amount">150 DH <span id="p-once1">/ à vie</span></div>
+      <ul class="features">
+        <li>✓ Inscription permanente sur Info-Maroc</li>
+        <li>✓ Bouton WhatsApp & Appel direct</li>
+        <li>✓ Localisation GPS Google Maps</li>
+        <li>✓ Référencement local SEO</li>
+      </ul>
+      <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro%2C%20je%20souhaite%20commander%20le%20Pack%20Annuaire%20(150%20DH)." target="_blank" class="btn btn-primary">Choisir ce pack</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Pack Vitrine Essentiel</h3>
+      <div class="amount">300 DH <span id="p-once2">/ à vie</span></div>
+      <ul class="features">
+        <li>✓ Site vitrine sur (*.tiqapro.com)</li>
+        <li>✓ Sécurité SSL Grade A & Vitesse Edge</li>
+        <li>✓ Carte QR professionnelle (?card=1)</li>
+        <li>✓ Bouton enregistrement contact (.vcf)</li>
+      </ul>
+      <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro%2C%20je%20souhaite%20commander%20le%20Pack%20Vitrine%20Essentiel%20(300%20DH)." target="_blank" class="btn btn-primary">Choisir ce pack</a>
+    </div>
+
+    <div class="price-card featured">
+      <div class="pop-badge">Le plus choisi</div>
+      <h3>Pack Catalogue Pro</h3>
+      <div class="amount">500 DH <span id="p-once3">/ à vie</span></div>
+      <ul class="features">
+        <li>✓ Catalogue interactif (Auto, Déco, Produits)</li>
+        <li>✓ Simulateur de prix & Commande WhatsApp</li>
+        <li>✓ Indexation Google Search Console</li>
+        <li>✓ Inscription offerte sur Info-Maroc</li>
+      </ul>
+      <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro%2C%20je%20souhaite%20commander%20le%20Pack%20Catalogue%20Pro%20(500%20DH)." target="_blank" class="btn btn-wa">Commander maintenant</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Pack Hôtellerie 5 Langues</h3>
+      <div class="amount">1 200 DH <span id="p-once4">/ à vie</span></div>
+      <ul class="features">
+        <li>✓ Plateforme en 5 langues (FR, AR, EN, ES, DE)</li>
+        <li>✓ Calculateur d'économie directe (-15%)</li>
+        <li>✓ Réservation directe 0% commission</li>
+        <li>✓ Carte QR réception (?card=1) & SEO</li>
+      </ul>
+      <a href="https://wa.me/212600044893?text=Bonjour%20TiqaPro%2C%20je%20souhaite%20commander%20le%20Pack%20H%C3%B4tellerie%205%20Langues%20(1200%20DH)." target="_blank" class="btn btn-primary">Choisir ce pack</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>TiqaPro Digital Agency (المعقول ديجيتال)</strong></p>
+  <div class="footer-links">
+    <a href="https://tiqapro.com">tiqapro.com</a>
+    <span>|</span>
+    <a href="mailto:contact@tiqapro.com">contact@tiqapro.com</a>
+    <span>|</span>
+    <a href="https://wa.me/212600044893" dir="ltr">+212 600 044 893</a>
+    <span>|</span>
+    <a href="https://www.linkedin.com/in/youness-dardary-83a939459" target="_blank">LinkedIn Fondateur</a>
+  </div>
+  <p style="font-size:0.8rem; opacity:0.75; margin-top:8px;">© 2027 TiqaPro Digital Agency — Agadir & Inezgane, Maroc. Tous droits réservés.</p>
+</footer>
+
+<script>
+  const translations = {
+    fr: {
+      dir: 'ltr',
+      pill: '🇲🇦 Agadir • Inezgane • Maroc — Auto-Entrepreneur Agréé',
+      title: 'Votre Site Web Professionnel, Sécurisé & Ultra-Rapide — Paiement Unique à Vie',
+      sub: 'Zéro abonnement mensuel, zéro base de données vulnérable. Nous concevons des plateformes sur mesure (SSL Grade A, Google PageSpeed 95–100) avec réservation directe WhatsApp et carte QR imprimable.',
+      btn1: '🚀 Explorer nos Démos Live',
+      btn2: '💎 Voir les Packs (dès 150 DH)',
+      btn3: '💬 Discuter sur WhatsApp',
+      s1Tag: 'PORTFOLIO OFFICIEL',
+      s1Title: 'Nos Réalisations Clients & Portail',
+      s1Sub: 'Des entreprises réelles au Maroc qui nous font confiance pour leur présence digitale',
+      s2Tag: 'DÉMONSTRATIONS INTERACTIVES',
+      s2Title: 'Testez nos Modèles Sur Mesure en Direct',
+      s2Sub: 'Chaque modèle ci-dessous est personnalisable instantanément avec votre nom, votre ville, vos photos et votre numéro WhatsApp',
+      s3Tag: 'TARIFS TRANSPARENTS',
+      s3Title: 'Un Seul Paiement, Votre Site à Vie',
+      s3Sub: 'Aucun abonnement mensuel, aucun frais caché. Vous êtes propriétaire de votre présence digitale'
+    },
+    ar: {
+      dir: 'rtl',
+      pill: '🇲🇦 أكادير • إنزكان • المغرب — مقاول ذاتي معتمد',
+      title: 'موقعك الإلكتروني الاحترافي، الآمن وفائق السرعة — دفعة واحدة مدى الحياة',
+      sub: 'بدون أي اشتراك شهري أو سنوي. نصمم منصات مخصصة بمعايير أمان عالمية (SSL Grade A) وسرعة فائقة على Google مع حجز مباشر عبر واتساب وبطاقة QR للطباعة.',
+      btn1: '🚀 تصفح نماذج العرض الحية',
+      btn2: '💎 الباقات والأسعار (ابتداءً من 150 DH)',
+      btn3: '💬 تواصل عبر واتساب',
+      s1Tag: 'أعمالنا المعتمدة',
+      s1Title: 'مشاريع زبائننا الفعليين وبوابة الدليل',
+      s1Sub: 'مشاريع حقيقية بالمغرب وضعت ثقتها في وكالة المعقول ديجيتال',
+      s2Tag: 'نماذج عرض تفاعلية (DÉMOS)',
+      s2Title: 'جرّب نماذجنا المصممة حسب القطاع مباشرة',
+      s2Sub: 'كل نموذج أدناه قابل للتخصيص الفوري باسم مشروعك، مدينتك، صورك ورقم واتساب الخاص بك',
+      s3Tag: 'باقات واضحة مدى الحياة',
+      s3Title: 'دفعة واحدة فقط، وتملك موقعك مدى الحياة',
+      s3Sub: 'بدون اشتراكات متكررة أو مصاريف مخفية — استثمار رقمي آمن لمشروعك'
+    },
+    en: {
+      dir: 'ltr',
+      pill: '🇲🇦 Agadir • Inezgane • Morocco — Certified Digital Agency',
+      title: 'Your Professional, Secure & Ultra-Fast Website — One-Time Lifetime Payment',
+      sub: 'Zero monthly subscriptions, zero vulnerable databases. We build custom websites (SSL Grade A, Google PageSpeed 95–100) with direct WhatsApp booking and printable QR cards.',
+      btn1: '🚀 Explore Live Demos',
+      btn2: '💎 View Packages (from 150 DH)',
+      btn3: '💬 Chat on WhatsApp',
+      s1Tag: 'OFFICIAL PORTFOLIO',
+      s1Title: 'Verified Client Projects & Directory',
+      s1Sub: 'Real businesses in Morocco that trust us with their digital presence',
+      s2Tag: 'INTERACTIVE DEMOS',
+      s2Title: 'Test Our Custom Industry Templates Live',
+      s2Sub: 'Every demo below can be instantly customized with your business name, city, photos, and WhatsApp number',
+      s3Tag: 'TRANSPARENT PRICING',
+      s3Title: 'One Single Payment, Own Your Website for Life',
+      s3Sub: 'No monthly subscriptions, no hidden fees. Full lifetime ownership'
+    }
+  };
+
+  function setLang(lang, btn) {
+    const t = translations[lang];
+    document.documentElement.lang = lang;
+    document.documentElement.dir = t.dir;
+    document.getElementById('h-pill').textContent = t.pill;
+    document.getElementById('h-title').textContent = t.title;
+    document.getElementById('h-sub').textContent = t.sub;
+    document.getElementById('h-btn1').textContent = t.btn1;
+    document.getElementById('h-btn2').textContent = t.btn2;
+    document.getElementById('h-btn3').textContent = t.btn3;
+    document.getElementById('s1-tag').textContent = t.s1Tag;
+    document.getElementById('s1-title').textContent = t.s1Title;
+    document.getElementById('s1-sub').textContent = t.s1Sub;
+    document.getElementById('s2-tag').textContent = t.s2Tag;
+    document.getElementById('s2-title').textContent = t.s2Title;
+    document.getElementById('s2-sub').textContent = t.s2Sub;
+    document.getElementById('s3-tag').textContent = t.s3Tag;
+    document.getElementById('s3-title').textContent = t.s3Title;
+    document.getElementById('s3-sub').textContent = t.s3Sub;
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
